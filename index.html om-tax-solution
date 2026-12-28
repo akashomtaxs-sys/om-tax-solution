@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OM TAX SOLUTION</title>
+<style>
+body{margin:0;font-family:Arial;background:#edf4ff;color:#243047;text-align:center}
+header{background:#102b59;color:white;padding:30px 12px}
+header h1{color:#ffc857}
+.hero{padding:35px 15px}
+h2{color:#174ea6}
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding:15px}
+.card{background:white;padding:20px 8px;border-radius:12px;box-shadow:0 2px 8px #0002}
+.btn{display:inline-block;padding:13px 20px;margin:8px;border-radius:8px;color:white;text-decoration:none;font-weight:bold}
+.call{background:#174ea6}
+.wa{background:#159b55}
+footer{background:#102b59;color:white;padding:25px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>OM TAX SOLUTION</h1>
+<p>Your Trusted Tax & Digital Service Partner</p>
+</header>
+
+<div class="hero">
+<h2>आपकी सभी Tax और Online Services का समाधान</h2>
+<p>PAN Card | ITR | GST | TDS | Online Form</p>
+<a class="btn call" href="tel:+919616028768">Call Now</a>
+<a class="btn wa" href="https://wa.me/919616028768" target="_blank">WhatsApp</a>
+</div>
+
+<h2>हमारी सेवाएँ</h2>
+<div class="services">
+<div class="card">🪪<h3>PAN Card</h3><p>नया आवेदन और सुधार</p></div>
+<div class="card">📄<h3>ITR Filing</h3><p>Income Tax Return</p></div>
+<div class="card">📊<h3>GST Registration</h3><p>GST रजिस्ट्रेशन</p></div>
+<div class="card">📑<h3>GST Return</h3><p>GST रिटर्न सेवा</p></div>
+<div class="card">💼<h3>TDS Return</h3><p>TDS संबंधी सहायता</p></div>
+<div class="card">💻<h3>Online Form</h3><p>ऑनलाइन आवेदन</p></div>
+</div>
+
+<footer>
+<h2 style="color:white">Contact Us</h2>
+<p>Mobile: 9616028768</p>
+<p>Service Area: Maskanwa, Gonda & Gorakhpur</p>
+<a class="btn call" href="tel:+919616028768">Call Now</a>
+<a class="btn wa" href="https://wa.me/919616028768">WhatsApp</a>
+<p>© OM TAX SOLUTION</p>
+</footer>
+
+</body>
+</html>
