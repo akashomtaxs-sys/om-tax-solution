@@ -3,20 +3,28 @@
 <html lang="hi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OM TAX SOLUTION</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OM TAX SOLUTION | Tax & Digital Services</title>
 <style>
-body{margin:0;font-family:Arial;background:#edf4ff;color:#243047;text-align:center}
-header{background:#102b59;color:white;padding:30px 12px}
-header h1{color:#ffc857}
-.hero{padding:35px 15px}
-h2{color:#174ea6}
-.services{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding:15px}
-.card{background:white;padding:20px 8px;border-radius:12px;box-shadow:0 2px 8px #0002}
-.btn{display:inline-block;padding:13px 20px;margin:8px;border-radius:8px;color:white;text-decoration:none;font-weight:bold}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7fb;color:#263247}
+header{background:#102b59;color:white;text-align:center;padding:30px 15px}
+header h1{color:#ffc857;margin:5px}
+header p{margin:8px}
+.hero{background:#e7efff;text-align:center;padding:45px 18px}
+.hero h2{color:#102b59;font-size:27px}
+.hero p{line-height:1.8}
+.btn{display:inline-block;padding:13px 20px;margin:8px;border-radius:7px;text-decoration:none;color:white;font-weight:bold}
 .call{background:#174ea6}
 .wa{background:#159b55}
-footer{background:#102b59;color:white;padding:25px}
+.container{max-width:1050px;margin:auto;padding:25px 15px}
+h2{text-align:center;color:#174ea6}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}
+.card{background:white;padding:22px;border-radius:12px;box-shadow:0 3px 12px #0001;text-align:center}
+.card h3{color:#174ea6}
+.card p{line-height:1.6}
+.contact{background:#e7efff;padding:30px 15px;text-align:center}
+footer{background:#102b59;color:white;text-align:center;padding:22px;line-height:1.8}
 </style>
 </head>
 <body>
@@ -26,30 +34,72 @@ footer{background:#102b59;color:white;padding:25px}
 <p>Your Trusted Tax & Digital Service Partner</p>
 </header>
 
-<div class="hero">
+<section class="hero">
 <h2>आपकी सभी Tax और Online Services का समाधान</h2>
-<p>PAN Card | ITR | GST | TDS | Online Form</p>
+<p>PAN Card | ITR | GST | TDS | Accounting | Online Form</p>
 <a class="btn call" href="tel:+919616028768">Call Now</a>
-<a class="btn wa" href="https://wa.me/919616028768" target="_blank">WhatsApp</a>
-</div>
+<a class="btn wa" href="https://wa.me/919616028768">WhatsApp Now</a>
+</section>
 
+<div class="container">
 <h2>हमारी सेवाएँ</h2>
 <div class="services">
-<div class="card">🪪<h3>PAN Card</h3><p>नया आवेदन और सुधार</p></div>
-<div class="card">📄<h3>ITR Filing</h3><p>Income Tax Return</p></div>
-<div class="card">📊<h3>GST Registration</h3><p>GST रजिस्ट्रेशन</p></div>
-<div class="card">📑<h3>GST Return</h3><p>GST रिटर्न सेवा</p></div>
-<div class="card">💼<h3>TDS Return</h3><p>TDS संबंधी सहायता</p></div>
-<div class="card">💻<h3>Online Form</h3><p>ऑनलाइन आवेदन</p></div>
+
+<div class="card">
+<h3>🪪 PAN Card</h3>
+<p>नया PAN Card आवेदन एवं सुधार संबंधी सहायता।</p>
 </div>
 
-<footer>
-<h2 style="color:white">Contact Us</h2>
-<p>Mobile: 9616028768</p>
-<p>Service Area: Maskanwa, Gonda & Gorakhpur</p>
+<div class="card">
+<h3>📄 Income Tax Return</h3>
+<p>Income Tax Return (ITR) फाइलिंग सहायता।</p>
+</div>
+
+<div class="card">
+<h3>📊 GST Registration</h3>
+<p>GST Registration एवं संबंधित सेवाएँ।</p>
+</div>
+
+<div class="card">
+<h3>📑 GST Return</h3>
+<p>GST Return फाइलिंग संबंधी सहायता।</p>
+</div>
+
+<div class="card">
+<h3>💼 TDS Return</h3>
+<p>TDS Return एवं संबंधित कार्य।</p>
+</div>
+
+<div class="card">
+<h3>💻 Online Form</h3>
+<p>विभिन्न ऑनलाइन फॉर्म भरने में सहायता।</p>
+</div>
+
+<div class="card">
+<h3>📚 Accounting & Tally</h3>
+<p>Accounting और Tally से संबंधित सेवाएँ।</p>
+</div>
+
+<div class="card">
+<h3>📝 Digital Services</h3>
+<p>विभिन्न डिजिटल सेवाओं में सहायता।</p>
+</div>
+
+</div>
+</div>
+
+<section class="contact">
+<h2>हमसे संपर्क करें</h2>
+<p><b>OM TAX SOLUTION</b></p>
+<p>मोबाइल: 9616028768</p>
+<p>सेवा क्षेत्र: Maskanwa, Gonda एवं Gorakhpur</p>
 <a class="btn call" href="tel:+919616028768">Call Now</a>
-<a class="btn wa" href="https://wa.me/919616028768">WhatsApp</a>
-<p>© OM TAX SOLUTION</p>
+<a class="btn wa" href="https://wa.me/919616028768">WhatsApp करें</a>
+</section>
+
+<footer>
+<p>© 2026 OM TAX SOLUTION</p>
+<p>आपका भरोसा, हमारी सेवा</p>
 </footer>
 
 </body>
